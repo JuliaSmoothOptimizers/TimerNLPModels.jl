@@ -1,7 +1,7 @@
 name = "TimerNLPModels"
 uuid = "dcfb2d1f-5e2a-5d7d-93fa-0656abb5c718"
-authors = ["tmigot <tangi.migot@gmail.com> and contributors"]
 version = "0.1.0"
+authors = ["tmigot <tangi.migot@gmail.com> and contributors"]
 
 [deps]
 NLPModels = "a4795742-8479-5a88-8948-cc11e1c8c1a6"
@@ -11,5 +11,5 @@ TimerOutputs = "a759f4b9-e2f1-59dc-863e-4aeb61b1ea8f"
 [compat]
 NLPModels = "0.21"
 NLPModelsTest = "0.10"
-TimerOutputs = "0.5"
+TimerOutputs = "0.5, 1"
 julia = "1.6"
